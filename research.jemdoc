@@ -2,23 +2,27 @@
 
 == Journal Publications
 
-- [https://arxiv.org/abs/2408.07231 Estimating the FDR of variable selection], Yixiang Luo, William Fithian, *Lihua Lei*, 2024. /To appear in Annals of Statistics (AoS)/.
+# - [https://doi.org/10.1093/biomet/asag053 Predictions as Surrogates: Revisiting Surrogate Outcomes in the Age of AI], Wenlong Ji, *Lihua Lei*, and Tijana Zrnic, 2026. /Biometrika, 113(4), asag053/. [https://arxiv.org/abs/2501.09731 Arxiv]
 
-- [https://arxiv.org/abs/2208.09542 Improving knockoffs with conditional calibration], Yixiang Luo, William Fithian, and *Lihua Lei*, 2025. /To appear in Annals of Statistics (AoS)/.
+- [https://doi.org/10.1287/mnsc.2024.08073 Learning from a Biased Sample], Roshni Sahoo, *Lihua Lei*, and Stefan Wager, 2026. /Management Science (MS)/. [https://arxiv.org/abs/2209.01754 Arxiv]
+
+- [https://doi.org/10.1214/26-AOS2625 Estimating the false discovery rate of variable selection], Yixiang Luo, William Fithian, and *Lihua Lei*, 2026. /Annals of Statistics (AoS), 54(4), 1793-1818/. [https://arxiv.org/abs/2408.07231 Arxiv]
+
+- [https://doi.org/10.1214/25-AOS2543 Improving knockoffs with conditional calibration], Yixiang Luo, William Fithian, and *Lihua Lei*, 2025. /Annals of Statistics (AoS), 53(5), 2283-2302/. [https://arxiv.org/abs/2208.09542 Arxiv]
 
 # - [https://projecteuclid.org/journals/annals-of-applied-statistics/volume-19/issue-2/Learn-then-test--Calibrating-predictive-algorithms-to-achieve-risk/10.1214/24-AOAS1998.full Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control], Anastasios Angelopoulos, Stephen Bates, Emmanuel Candès, Michael I. Jordan, and *Lihua Lei*, 2025 /Annals of Applied Statistics (AoAS), 19(2), 1641-1662/. [https://arxiv.org/abs/2110.01052 Arxiv]
 
-- [https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2441416 Discussion of ”Data Fission: Splitting a Single Data Point” – Some Asymptotic Results for Data Fission]. *Lihua Lei*, 2025, /Journal of the American Statistical Association (JASA)}, 120(549), 147-150, (invited discussion paper)/. [https://arxiv.org/abs/2409.03069 Arxiv]
+- [https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2441416 Discussion of ”Data Fission: Splitting a Single Data Point” – Some Asymptotic Results for Data Fission]. *Lihua Lei*, 2025, /Journal of the American Statistical Association (JASA), 120(549), 147-150, (invited discussion paper)/. [https://arxiv.org/abs/2409.03069 Arxiv]
 
-- [https://onlinelibrary.wiley.com/doi/full/10.3982/QE1962 Double-Robust Two-Way-Fixed-Effects Regression For Panel Data], Dmitry Arkhangelsky, Guido W. Imbens, *Lihua Lei*, and Xiaoman Luo, 2021. /Quantitative Economics (QE), 15(4), 999-1034/. [https://arxiv.org/abs/2107.13737 Arxiv]
+- [https://onlinelibrary.wiley.com/doi/full/10.3982/QE1962 Design-Robust Two-Way-Fixed-Effects Regression For Panel Data], Dmitry Arkhangelsky, Guido W. Imbens, *Lihua Lei*, and Xiaoman Luo, 2024. /Quantitative Economics (QE), 15(4), 999-1034/. [https://arxiv.org/abs/2107.13737 Arxiv]
 
 - [https://projecteuclid.org/journals/annals-of-statistics/volume-52/issue-1/Adaptive-novelty-detection-with-false-discovery-rate-guarantee/10.1214/23-AOS2338.full Adaptive novelty detection with false discovery rate guarantee], Ariane Marandon, *Lihua Lei*, David Mary, and Etienne Roquain, 2024. /Annals of Statistics (AoS), 52(1), 157-183/. [https://arxiv.org/abs/2208.06685 Arxiv]
 
-- [https://onlinelibrary.wiley.com/doi/full/10.1002/sta4.570 A Discussion of Tse and Davidson (2022)“A Note on Universal Inference”], Asher Spector, *Lihua Lei*, Emmanuel Candès, 2023. /Stat/
+- [https://onlinelibrary.wiley.com/doi/full/10.1002/sta4.570 A Discussion of “A Note on Universal Inference” by Tse and Davison], Asher Spector, Emmanuel Candès, and *Lihua Lei*, 2023. /Stat/
 
 - [https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-1/Testing-for-outliers-with-conformal-p-values/10.1214/22-AOS2244.full Testing for Outliers with Conformal p-values], Stephen Bates, Emmanuel Candès, *Lihua Lei*, Yaniv Romano, and Matteo Sesia, 2023. /Annals of Statistics (AoS), 51(1), 149-178/.
 
-- [https://arxiv.org/abs/2103.09763 Conformalized Survival Analysis], Emmanuel Candès, *Lihua Lei*, and Zhimei Ren, 2022+. /To appear in Journal of the Royal Statistical Society: Series B (JRSS-B)/.
+- [https://arxiv.org/abs/2103.09763 Conformalized Survival Analysis], Emmanuel Candès, *Lihua Lei*, and Zhimei Ren, 2023. /Journal of the Royal Statistical Society: Series B (JRSS-B), 85(1), 24-45/.
 
 - [https://epubs.siam.org/doi/abs/10.1137/21M1394308 Adaptivity of Stochastic Gradient Methods for Nonconvex Optimization], Samuel Horváth, *Lihua Lei*, Peter Richtárik, and Michael I. Jordan, 2022. /SIAM Journal on Mathematics of Data Science (SIMODS), 4 (2022), 634-648/. [https://arxiv.org/abs/2002.05359 Arxiv]
 
@@ -26,21 +30,21 @@
 
 # - [https://dl.acm.org/doi/10.1145/3478535 Distribution-Free, Risk-Controlling Prediction Sets], Stephen Bates, Anastasios Angelopoulos, *Lihua Lei*, Jitendra Malik, and Michael I. Jordan, 2021. /Journal of the ACM, 68 (2021), 1-34/. [https://arxiv.org/abs/2101.02703 Arxiv]
 
-- [https://academic.oup.com/biomet/article-abstract/109/2/457/6362862?redirectedFrom=fulltext Smoothed Nested Testing on Directed Acyclic Graphs], Jackson H. Loper, *Lihua Lei*, William Fithian, and Wesley Tansey, 2021. /To appear in Biometrika/. [https://arxiv.org/abs/1911.09200 Arxiv]
+- [https://academic.oup.com/biomet/article-abstract/109/2/457/6362862?redirectedFrom=fulltext Smoothed Nested Testing on Directed Acyclic Graphs], Jackson H. Loper, *Lihua Lei*, William Fithian, and Wesley Tansey, 2022. /Biometrika, 109(2), 457-471/. [https://arxiv.org/abs/1911.09200 Arxiv]
 
 - [https://rss.onlinelibrary.wiley.com/doi/abs/10.1111/rssb.12445 Conformal Inference of Counterfactuals and Individual Treatment Effects], *Lihua Lei*, and Emmanuel Candès, 2021. /Journal of the Royal Statistical Society: Series B (JRSS-B), 83, 911-938/. [https://arxiv.org/abs/2006.06138 Arxiv]
 
-- [https://academic.oup.com/biomet/article-abstract/108/4/815/6042141 Regression adjustment in randomized experiments with a diverging number of covariates], *Lihua Lei*, and Peng Ding, 2020. /Biometrika, 108, 815-828/. [https://arxiv.org/abs/1806.07585 Arxiv]
+- [https://academic.oup.com/biomet/article-abstract/108/4/815/6042141 Regression adjustment in completely randomized experiments with a diverging number of covariates], *Lihua Lei*, and Peng Ding, 2021. /Biometrika, 108, 815-828/. [https://arxiv.org/abs/1806.07585 Arxiv]
 
 - [https://www.tandfonline.com/doi/full/10.1080/01621459.2020.1833888 Hierarchical community detection by recursive partitioning], Tianxi Li, *Lihua Lei*, Sharmodeep Bhattacharyya, Koen Van den Berge, Purnamrita Sarkar, Peter J. Bickel, and Elizaveta Levina, 2020. /Journal of the American Statistical Association (JASA), 117(538), 951–968/. [https://arxiv.org/abs/1810.01509 Arxiv]
 
 - [https://academic.oup.com/biomet/article-abstract/108/2/397/5913387 An Assumption-Free Exact Test For Fixed-Design Linear Models With Exchangeable Errors], *Lihua Lei*, and Peter J. Bickel, 2021. /Biometrika, 108, 397-412/. [https://arxiv.org/abs/1907.06133 Arxiv]
 
-- [https://academic.oup.com/biomet/article/108/2/253/5879274 A general interactive framework for FDR control under structural constraints], *Lihua Lei*, Aaditya Ramdas, and William Fithian, 2021. /Biometrika, 108, 253-267/. [https://arxiv.org/abs/1710.02776 Arxiv]
+- [https://academic.oup.com/biomet/article/108/2/253/5879274 A general interactive framework for false discovery rate control under structural constraints], *Lihua Lei*, Aaditya Ramdas, and William Fithian, 2021. /Biometrika, 108, 253-267/. [https://arxiv.org/abs/1710.02776 Arxiv]
 
 - [https://epubs.siam.org/doi/abs/10.1137/19M1256919 On the Adaptivity of Stochastic Gradient-Based Optimization], *Lihua Lei*, and Michael I. Jordan, 2020. /SIAM Journal on Optimization (SIOPT), 30, 1473-1500/. [https://arxiv.org/abs/1904.04480 Arxiv]
 
-- [https://www.sciencedirect.com/science/article/pii/S0304407620302694 Overlap in Observational Studies With High-Dimensional Covariates], Alexander D'Amour, Peng Ding, Avi Feller, *Lihua Lei*, and Jasjeet Sekhon, 2019. /Journal of Econometrics (JoE), 221, 644-654/. [https://arxiv.org/abs/1711.02582 Arxiv]
+- [https://www.sciencedirect.com/science/article/pii/S0304407620302694 Overlap in Observational Studies With High-Dimensional Covariates], Alexander D'Amour, Peng Ding, Avi Feller, *Lihua Lei*, and Jasjeet Sekhon, 2021. /Journal of Econometrics (JoE), 221, 644-654/. [https://arxiv.org/abs/1711.02582 Arxiv]
 
 - [https://rss.onlinelibrary.wiley.com/doi/abs/10.1111/rssb.12274 AdaPT: An interactive procedure for multiple testing with side information], *Lihua Lei*, and William Fithian, 2018. /Journal of the Royal Statistical Society: Series B (JRSS-B) *80* (2018), 649-679/. [https://arxiv.org/abs/1609.06035 Arxiv]
 
@@ -48,13 +52,25 @@
 
 - [http://www3.stat.sinica.edu.tw/statistica/j26n4/j26n416/j26n416.html Functional Coefficient Moving Average Model With Applications To Forecasting Chinese CPI], Song Xi Chen, *Lihua Lei*, and Yundong Tu. /Statistica Sinica, 26, 1649-1672/.
 
-# == Conference Publications
+== Conference Publications
 
-# - [https://arxiv.org/abs/2502.20285 Conformal Tail Risk Control for Large Language Model Alignment], Catherine Chen, Jingyan Shen, J., Zhun Deng, *Lihua Lei*, /International Conference on Machine Learning (ICML), 2025/.
+- [https://arxiv.org/abs/2611.00441 OmniMechanism Design for Human-AI Collaboration with Impressionable Minds], Tianwei Gao, Yifei Pang, Lunjia Hu, Kate Donahue, *Lihua Lei*, Vahid Tarokh, Zhun Deng, 2026. /NeurIPS, 2026/.
+
+- [https://arxiv.org/abs/2603.13688 When Should Humans Step In? Optimal Human Dispatching in AI-Assisted Decisions], Lezhi Tan, Naomi Sagan, *Lihua Lei*, Jose Blanchet, 2026. /NeurIPS, 2026/.
+
+- [https://arxiv.org/abs/2512.25042 Compound Estimation for Binomials], Yan Chen, *Lihua Lei*, 2025. /ACM EC, 2026/.
+
+- [https://arxiv.org/abs/2606.00320 Adversarially Robust Control of Conditional Value-at-Risk via Rockafellar-Uryasev Conformal Inference], Catherine Chen, Jingyan Shen, Zhun Deng, *Lihua Lei*, 2026. /ICML, 2026/.
+
+- [https://papers.neurips.cc/paper_files/paper/2025/hash/b1be87ef779a7e16ae0c6b2541c9ad57-Abstract-Conference.html Statistical Inference under Performativity], Xiang Li, Yunai Li, Huiying Zhong, *Lihua Lei*, and Zhun Deng, 2025. /NeurIPS/.
+
+- [Theory_Transfer.pdf The Transfer Performance of Economic Models], Isaiah Andrews, Drew Fudenberg, *Lihua Lei*, Annie Liang, and Chaofeng Wu, 2022. /ACM EC, 2025, 668-669/. [https://arxiv.org/abs/2202.04796 Arxiv]
+
+# - [https://arxiv.org/abs/2502.20285 Conformal Tail Risk Control for Large Language Model Alignment], Catherine Chen, Jingyan Shen, Zhun Deng, *Lihua Lei*, /International Conference on Machine Learning (ICML), 2025/.
 
 # - [https://arxiv.org/abs/2309.04002 Total Variation Floodgate for Variable Importance Inference in Classification], Wenshuo Wang, Lucas Janson, *Lihua Lei*, Aaditya Ramdas, /International Conference on Machine Learning (ICML), 2024/.
 
-# - [https://arxiv.org/abs/2208.02814 Conformal Risk Control] Anastasios Angelopoulos, Stephen Bates, Adam Fisch, *Lihua Lei*, and Tal Schuster, /International Conference on Learning Representations (ICLR), 2023/.
+# - [https://arxiv.org/abs/2208.02814 Conformal Risk Control] Anastasios Angelopoulos, Stephen Bates, Adam Fisch, *Lihua Lei*, and Tal Schuster, /International Conference on Learning Representations (ICLR), 2024/.
 
 # - [https://arxiv.org/abs/2001.09623 Variance Reduction with Sparse Gradients], Melih Elibol, *Lihua Lei*, Michael I. Jordan, /International Conference on Learning Representations (ICLR), 2020/.
 
@@ -62,7 +78,7 @@
 
 # - [https://papers.nips.cc/paper/6829-non-convex-finite-sum-optimization-via-scsg-methods.pdf Nonconvex Finite-Sum Optimization Via SCSG Methods], *Lihua Lei*, Cheng Ju, Jianbo Chen, and Michael I. Jordan. /Advances in Neural Information Processing Systems (NIPS), 2017/. [https://arxiv.org/abs/1706.09156 Arxiv]
 
-# - [http://proceedings.mlr.press/v54/lei17a.html Less than a Single Pass: Stochastically Controlled Stochastic Gradient Method], *Lihua Lei*, and Michael I. Jordan. /International Conference on Artificial Intelligence and Statistics (AISTATS), 2016/. [https://arxiv.org/abs/1609.03261 Arxiv] (The Arxiv version adds an erratum for the AISTATS camera-ready version)
+# - [http://proceedings.mlr.press/v54/lei17a.html Less than a Single Pass: Stochastically Controlled Stochastic Gradient Method], *Lihua Lei*, and Michael I. Jordan. /International Conference on Artificial Intelligence and Statistics (AISTATS), 2017/. [https://arxiv.org/abs/1609.03261 Arxiv] (The Arxiv version adds an erratum for the AISTATS camera-ready version)
 
 # - [http://proceedings.mlr.press/v48/lei16.pdf Power of Ordered Hypothesis Testing], *Lihua Lei*, and William Fithian. /International Conference on Machine Learning (ICML), 2016/. [https://arxiv.org/abs/1606.01969 Arxiv]
 
@@ -70,19 +86,29 @@
 
 - [https://arxiv.org/abs/2310.08115 Model-Agnostic Covariate-Assisted Inference on Partially Identified Causal Effects], Wenlong Ji, *Lihua Lei*, Asher Spector, 2023. Under Major Revision /Journal of Political Economy (JPE)/.
 
-- [https://arxiv.org/abs/2312.07520 Estimating Counterfactual Matrix Means with Short Panel Data], *Lihua Lei* and Brad Ross, 2023. Under R\&R at /Econometrica/.
+- [https://arxiv.org/abs/2312.07520 Estimating Counterfactual Matrix Means with Short Panel Data], *Lihua Lei* and Brad Ross, 2023. Conditionally accepted at /Econometrica/.
 
-- [https://arxiv.org/abs/2209.01754 Learning from a Biased Sample], Roshni Sahoo, *Lihua Lei*, and Stefan Wager, 2022. Under R\&R at /Management Science (MS)/.
+- [https://arxiv.org/abs/2603.19480 Regression Adjustments for Double Randomization in Two-Sided Marketplaces], Timothy Sudijono, *Lihua Lei*, Lorenzo Masoero, Suhas Vijaykumar, Guido Imbens, James McQueen, 2026. Invited to resubmit to /Annals of Statistics (AoS)/.
+
+- [https://arxiv.org/abs/2501.09015 Family-wise Error Rate Control with E-values], William Hartog and *Lihua Lei*, 2025. Under minor revision at /Annals of Statistics (AoS)/.
 
 == Preprints
 
-- [https://lihualei71.github.io/FDR_BH_gaussian_lower_bound_one_two_sided.pdf How Much Can Gaussian Dependence Inflate the Benjamini–Hochberg Procedure’s FDR?], *Lihua Lei*, 2026
+- [https://arxiv.org/abs/2612.17969 Two Routes to Validity: Nonstandard Standard Errors Are More Robust Than We Think], Peng Ding, *Lihua Lei*, Zifeng Zhang, Wen Zhou, 2026
 
-- [https://arxiv.org/abs/2607.12345 Forecasting Inflation with Microdata: An Adaptive Machine Learning Approach] Catherine Chen, Chen Gao, Jonathon Hazell, *Lihua Lei*, Chen Lian, 2026
+- [https://arxiv.org/abs/2611.00438 Inference under Performativity: From Policy Feedback to Self-Evolving Systems], Tianwei Gao, Garrett G. Wen, Huiying Zhong, *Lihua Lei*, Weijie Su, Zhun Deng, 2026
 
-# - [https://arxiv.org/abs/2501.09731 Predictions as surrogates: Revisiting surrogate outcomes in the age of AI], Wenlong Ji, *Lihua Lei*, Tijana Zrnic, 2025
+- [https://arxiv.org/abs/2610.36352 Many Hands Make Light Work: Long-Term Effect Inference for the Experiment Reservoir], Will Hartog, *Lihua Lei*, Mandar Rahurkar, Navdeep Sahni, Yixin Tang, 2026
 
-- [https://arxiv.org/abs/2501.09015 Family-wise Error Rate Control with E-values], William Hartog, *Lihua Lei*, 2025
+- [https://arxiv.org/abs/2607.14812 How Much Can Gaussian Dependence Inflate the Benjamini-Hochberg Procedure's FDR?], *Lihua Lei*, 2026
+
+- [https://arxiv.org/abs/2607.12345 Forecasting Inflation with Microdata: An Adaptive Machine Learning Approach], Catherine Chen, Chen Gao, Jonathon Hazell, *Lihua Lei*, Chen Lian, 2026
+
+- [https://arxiv.org/abs/2512.23211 Nonparametric Identification of Demand without Exogenous Product Characteristics], Kirill Borusyak, Jiafeng Chen, Peter Hull, *Lihua Lei*, 2025
+
+- [https://arxiv.org/abs/2511.11862 Compound Selection Decisions: An Almost SURE Approach], Jiafeng Chen, *Lihua Lei*, Timothy Sudijono, Liyang Sun, Tian Xie, 2025
+
+- [https://arxiv.org/abs/2506.16658 Multi-Armed Bandits With Machine Learning-Generated Surrogate Rewards], Wenlong Ji, Yihan Pan, Ruihao Zhu, *Lihua Lei*, 2025
 
 - [https://arxiv.org/abs/2406.05548 Causal Interpretation of Regressions With Ranks], *Lihua Lei*, 2024
 
@@ -94,13 +120,13 @@
 
 - [dist_free_extremum_conditional_mean.pdf Distribution-free inference on the extremum of conditional expectations via classification], *Lihua Lei*, 2023
 
-- [Theory_Transfer.pdf The Transfer Performance of Economics Models], Isaiah Andrews, Drew Fudenberg, *Lihua Lei*, Annie Liang, and Chaofeng Wu, 2023
-
 - [https://arxiv.org/abs/2304.11735 Policy Learning under Biased Sample Selection], *Lihua Lei*, Roshni Sahoo, and Stefan Wager, 2023.
+
+- [https://arxiv.org/abs/2212.14185 What Estimators Are Unbiased For Linear Models?], *Lihua Lei*, Jeffrey Wooldridge, 2022
 
 - [ovalue.pdf Distribution-Free Assessment of Population Overlap in Observational Studies], *Lihua Lei*, Alexander D'Amour, Peng Ding, Avi Feller, and Jasjeet Sekhon, 2021.
 
-- [https://arxiv.org/abs/2106.15743 BONuS: Multiple multivariate testing with a data-adaptivetest statistic], Chiao-Yu Yang, *Lihua Lei*, Nhat Ho, and William Fithian, 2021.
+- [https://arxiv.org/abs/2106.15743 BONuS: Multiple multivariate testing with a data-adaptive test statistic], Zhifei Li, Chiao-Yu Yang, *Lihua Lei*, Nhat Ho, William Fithian, 2021.
 
 - [https://arxiv.org/abs/2004.14531 Consistency of Spectral Clustering on Hierarchical Stochastic Block Models], *Lihua Lei*, Xiaodong Li, and Xingmei Lou, 2020.
 
